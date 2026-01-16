@@ -1,6 +1,5 @@
 # Document-Analysis-Demo
 
-# Cortex-Search-Demo
 
 
 The Notebook
